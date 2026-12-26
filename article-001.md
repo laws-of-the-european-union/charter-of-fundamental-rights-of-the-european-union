@@ -1,0 +1,3 @@
+## Article 1 · Human dignity
+
+Human dignity is inviolable. It must be respected and protected.

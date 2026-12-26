@@ -1,0 +1,3 @@
+## Article 6 · Right to liberty and security
+
+Everyone has the right to liberty and security of person.

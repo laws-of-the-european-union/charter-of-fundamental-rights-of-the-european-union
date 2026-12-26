@@ -1,0 +1,3 @@
+## Article 22 · Cultural, religious and linguistic diversity
+
+The Union shall respect cultural, religious and linguistic diversity.

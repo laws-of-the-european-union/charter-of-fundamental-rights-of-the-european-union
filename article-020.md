@@ -1,0 +1,3 @@
+## Article 20 · Equality before the law
+
+Everyone is equal before the law.

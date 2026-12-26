@@ -1,0 +1,3 @@
+## Article 29 · Right of access to placement services
+
+Everyone has the right of access to a free placement service.

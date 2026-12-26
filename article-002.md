@@ -1,0 +1,5 @@
+## Article 2 · Right to life
+
+1. Everyone has the right to life.
+
+2. No one shall be condemned to the death penalty, or executed.

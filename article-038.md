@@ -1,0 +1,3 @@
+## Article 38 · Consumer protection
+
+Union policies shall ensure a high level of consumer protection.
